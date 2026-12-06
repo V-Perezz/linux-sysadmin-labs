@@ -97,3 +97,7 @@ sudo reboot                               # 6. confirmar que arranca limpio
 - `fstab` es uno de los archivos más delicados del sistema: un error de una letra deja el servidor sin arrancar.
 - Buenas prácticas: **respaldar**, montar por **UUID**, probar con `mount -a` y `findmnt --verify`, y usar `nofail` en discos que no son críticos.
 - Saber entrar en emergency mode y editar GRUB también es una habilidad de **respuesta a incidentes**. Y también muestra por qué hay que **proteger GRUB con contraseña**: quien tenga acceso físico o a la consola puede tomar control del sistema.
+
+---
+
+[⬅️ Volver al índice](../README.md)

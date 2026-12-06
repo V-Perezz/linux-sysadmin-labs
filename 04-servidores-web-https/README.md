@@ -80,3 +80,7 @@ curl -I http://localhost
 - Llave privada con permisos `600`, solo legible por root.
 
 Lo uso en mis proyectos reales: mis aplicaciones en producción corren detrás de **Nginx + PM2** en VPS, con TLS gestionado a través de **Cloudflare**.
+
+---
+
+[⬅️ Volver al índice](../README.md)

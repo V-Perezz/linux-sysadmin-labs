@@ -108,3 +108,7 @@ Cliente ◄──────DHCPACK──────────────�
 - **DNS:** recursión solo para la red interna (`allow-recursion`), **transferencias de zona prohibidas** (`allow-transfer { none; }`) y versión oculta. Una transferencia de zona abierta (AXFR) le regala al atacante el mapa completo de la red.
 - **DHCP:** `authoritative;` en el servidor legítimo. En los switches, **DHCP Snooping** evita servidores DHCP falsos (*rogue DHCP*), que se usan para ataques Man-in-the-Middle.
 - **DNS spoofing:** a largo plazo, DNSSEC.
+
+---
+
+[⬅️ Volver al índice](../README.md)

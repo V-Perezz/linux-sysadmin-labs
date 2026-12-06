@@ -97,3 +97,7 @@ En Windows también con **WinSCP** o **FileZilla** (protocolo SFTP, puerto 22).
 - Usuarios con shell `nologin`: no pueden abrir una terminal.
 - Rango de puertos pasivos fijo, para abrir solo eso en el firewall.
 - SFTP con `ForceCommand internal-sftp`, sin reenvío de puertos ni X11.
+
+---
+
+[⬅️ Volver al índice](../README.md)

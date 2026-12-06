@@ -1,4 +1,4 @@
-# 🐧 Linux SysAdmin Labs
+<p align="center"><img src="./assets/banner.svg" alt="Linux SysAdmin Labs" width="100%"></p>
 
 Laboratorios de **administración de sistemas Linux** que hice en la materia *Sistemas Operativos 3* del Tecnólogo en Ciberseguridad (ITLA): desde instalar distribuciones hasta montar servidores web con HTTPS, FTP/SFTP, correo, DNS, DHCP, contenedores Docker y virtualización.
 

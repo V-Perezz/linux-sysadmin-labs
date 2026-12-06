@@ -72,3 +72,7 @@ docker volume ls                    # datos persistentes
 - Usar imágenes **oficiales o verificadas** y fijar versiones en producción (no `latest`).
 - `restart: unless-stopped`, límites de memoria y `read_only` / `no-new-privileges` donde el servicio lo permite.
 - Escanear imágenes por vulnerabilidades: `docker scout cves nginx:alpine` o `trivy image nginx:alpine`.
+
+---
+
+[⬅️ Volver al índice](../README.md)

@@ -65,3 +65,7 @@ sudo find /etc -mtime -1 -type f
 sudo grep -n "^PermitRootLogin" /etc/ssh/sshd_config
 ```
 - `rm` **no tiene papelera**: un `rm -rf` mal escrito no se puede deshacer. Por eso uso `rm -ri` cuando no estoy seguro.
+
+---
+
+[⬅️ Volver al índice](../README.md)

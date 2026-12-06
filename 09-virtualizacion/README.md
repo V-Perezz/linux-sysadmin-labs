@@ -105,3 +105,7 @@ Proxmox es el que más uso fuera de clase: en mi pasantía de TI en el **Metro d
 - **Snapshots** antes de cambios o de analizar algo sospechoso: permiten volver a un estado limpio. Es la base de un laboratorio de análisis de malware.
 - Panel de Proxmox: no exponerlo a Internet, usar **2FA** y usuarios con roles en vez de `root@pam`.
 - La virtualización anidada es para laboratorio: **en producción baja el rendimiento**.
+
+---
+
+[⬅️ Volver al índice](../README.md)

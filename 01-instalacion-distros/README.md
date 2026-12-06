@@ -80,3 +80,7 @@ systemctl --failed         # servicios con errores
 - No usar `root` directamente; trabajar con `sudo`.
 - Actualizar el sistema justo después de instalar.
 - **No desactivar SELinux** para "que funcione": se ajustan los contextos y booleanos.
+
+---
+
+[⬅️ Volver al índice](../README.md)

@@ -103,3 +103,7 @@ mailq                                      # cola vacía = todo entregado
 
 ## 🧠 Lo que aprendí
 Al hacer la sesión SMTP a mano entendí por qué es tan fácil **falsificar el remitente** (`MAIL FROM` acepta lo que sea). Es la base de muchos ataques de phishing, y por eso existen SPF, DKIM y DMARC.
+
+---
+
+[⬅️ Volver al índice](../README.md)
