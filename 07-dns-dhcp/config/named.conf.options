@@ -1,0 +1,35 @@
+// =============================================================================
+// named.conf.options - Opciones globales de BIND9
+// Ruta: /etc/bind/named.conf.options
+// =============================================================================
+
+// Redes de confianza del laboratorio
+acl "red_interna" {
+    127.0.0.1;
+    192.168.56.0/24;
+};
+
+options {
+    directory "/var/cache/bind";
+
+    // Solo la red interna puede hacer consultas recursivas
+    recursion yes;
+    allow-recursion { red_interna; };
+    allow-query     { red_interna; };
+
+    // Nadie puede copiar las zonas completas (AXFR)
+    allow-transfer { none; };
+
+    // Reenviar a DNS públicos lo que no sea de lab.local
+    forwarders {
+        1.1.1.1;
+        8.8.8.8;
+    };
+
+    // Ocultar la versión de BIND
+    version "no disponible";
+
+    dnssec-validation auto;
+    listen-on { 127.0.0.1; 192.168.56.10; };
+    listen-on-v6 { none; };
+};

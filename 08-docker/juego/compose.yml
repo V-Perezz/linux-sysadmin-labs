@@ -1,0 +1,13 @@
+# =============================================================================
+# Juego 2048 en un contenedor (sitio estático servido por Nginx)
+# Uso: docker compose up -d  →  http://IP:8081
+# =============================================================================
+services:
+  juego-2048:
+    image: alexwhen/docker-2048
+    container_name: juego-2048
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true

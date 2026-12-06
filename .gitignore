@@ -1,0 +1,11 @@
+# Datos generados por docker-mailserver (buzones, cuentas, logs)
+08-docker/correo/dms/
+
+# Certificados y llaves generados localmente
+*.key
+*.pem
+*.crt
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

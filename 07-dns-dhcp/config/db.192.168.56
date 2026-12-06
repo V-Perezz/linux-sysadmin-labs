@@ -1,0 +1,19 @@
+; =============================================================================
+; db.192.168.56 - Zona inversa de la red 192.168.56.0/24
+; Ruta: /etc/bind/db.192.168.56
+; =============================================================================
+$TTL    86400
+@       IN      SOA     ns1.lab.local. admin.lab.local. (
+                        2026120601      ; Serial
+                        3600            ; Refresh
+                        1800            ; Retry
+                        604800          ; Expire
+                        86400 )         ; Negative Cache TTL
+
+@       IN      NS      ns1.lab.local.
+
+; Último octeto -> nombre completo
+10      IN      PTR     ns1.lab.local.
+11      IN      PTR     web.lab.local.
+12      IN      PTR     mail.lab.local.
+13      IN      PTR     pve.lab.local.

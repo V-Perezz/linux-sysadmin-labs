@@ -1,0 +1,28 @@
+; =============================================================================
+; db.lab.local - Zona directa del dominio lab.local
+; Ruta: /etc/bind/db.lab.local
+; Aumentar el Serial cada vez que se modifique la zona
+; =============================================================================
+$TTL    86400
+@       IN      SOA     ns1.lab.local. admin.lab.local. (
+                        2026120601      ; Serial (AAAAMMDDnn)
+                        3600            ; Refresh
+                        1800            ; Retry
+                        604800          ; Expire
+                        86400 )         ; Negative Cache TTL
+
+; Servidores de nombres
+@       IN      NS      ns1.lab.local.
+
+; Servidor de correo
+@       IN      MX  10  mail.lab.local.
+
+; Registros A
+ns1     IN      A       192.168.56.10
+web     IN      A       192.168.56.11
+mail    IN      A       192.168.56.12
+pve     IN      A       192.168.56.13
+
+; Alias
+www     IN      CNAME   web.lab.local.
+ftp     IN      CNAME   ns1.lab.local.

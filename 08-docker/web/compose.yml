@@ -1,0 +1,20 @@
+# =============================================================================
+# Página web estática con Nginx
+# Uso: docker compose up -d  →  http://IP:8082
+# =============================================================================
+services:
+  web:
+    image: nginx:alpine
+    container_name: web-lab
+    ports:
+      - "8082:80"
+    volumes:
+      # El contenido del sitio se monta en solo lectura desde el host
+      - ./html:/usr/share/nginx/html:ro
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+    security_opt:
+      - no-new-privileges:true

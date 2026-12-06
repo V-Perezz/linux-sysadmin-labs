@@ -1,0 +1,23 @@
+# =============================================================================
+# Homebox - Sistema de inventario (artículos, ubicaciones, garantías)
+# Uso: docker compose up -d  →  http://IP:7745
+# =============================================================================
+services:
+  homebox:
+    image: ghcr.io/sysadminsmedia/homebox:latest
+    container_name: inventario
+    ports:
+      - "7745:7745"
+    environment:
+      - HBOX_LOG_LEVEL=info
+      - HBOX_LOG_FORMAT=text
+      # Desactivar el registro público después de crear la cuenta de administrador
+      - HBOX_OPTIONS_ALLOW_REGISTRATION=true
+    volumes:
+      - homebox-datos:/data       # base de datos y adjuntos persistentes
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  homebox-datos:
